@@ -1,0 +1,5 @@
+# 本地/系统垃圾，不入库
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
